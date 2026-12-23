@@ -1,0 +1,8 @@
+# Gas cylinder prototype dataset, YOLO detection format.
+# Label rules: GUIDELINE.md   Photo licences: sources.csv   Check: python validate_dataset.py
+path: .
+train: images/train
+val: images/val
+
+names:
+  0: gas_cylinder

@@ -1,0 +1,37 @@
+Photo                         labels   model  same  overlap
+01_exploded_pair                   2       1     1      97%
+02_abandoned_yard                 18       3     3      87%
+03_chained_row                    14       0     0        -
+04_lying_on_paving                 1       0     0        -
+05_rows_on_grass                  16       0     0        -
+06_car_parts                       1       1     1      96%
+07_yard_with_pallets               2       1     1      86%
+08_building_site                   2       1     1      94%
+09_yellow_wall                     1       0     0        -
+10_metal_wall                      1       0     0        -
+11_narrowboat                      8       7     7      93%
+12_shop_trolley                    4       3     3      94%
+13_under_metal_hood                4       1     0        -
+14_overgrown_wall                  6       0     0        -
+15_crowded_quay                   16       0     0        -
+16_old_and_worn                    1       0     0        -
+17_flood_debris                    1       1     1      94%
+18_storm_cleanup_boat              9       4     2      67%
+19_garden_pair                     2       2     2      94%
+20_delivery_cart                   4       0     0        -
+21_none_metal_turnings             0       0     0        -
+22_none_bent_pipes                 0       0     0        -
+23_none_factory_scrap              0       0     0        -
+24_none_rusty_sheet                0       0     0        -
+25_none_blue_drums                 0       4     0        -
+26_dark_room                       1       0     0        -
+27_burning_on_floor                1       0     0        -
+28_behind_the_jugs                 1       2     1      97%
+29_overgrown_pair                  2       0     0        -
+30_none_dirty_barrels              0       0     0        -
+
+Found by the model: 23
+Missed by the model: 95
+Wrong boxes: 8
+Average overlap: 90%
+Lowest overlap: 52%

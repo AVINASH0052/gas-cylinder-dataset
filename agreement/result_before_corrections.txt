@@ -1,0 +1,12 @@
+Photo                        round 1 round 2  same  overlap
+02_abandoned_yard                 17      16    16      94%
+08_building_site                   2       2     2      94%
+12_shop_trolley                    4       4     4      94%
+18_storm_cleanup_boat              9       9     9      95%
+20_delivery_cart                   4       4     3      82%
+
+Same cylinder found in both rounds: 34
+Only in round 1: 2
+Only in round 2: 1
+Average overlap: 93%
+Lowest overlap: 59%
